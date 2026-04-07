@@ -54,6 +54,10 @@ MovieBookingSystem/
             │   ├── TheatreDAO.java             ← DML + DRL for Theatre + Seat
             │   └── CancellationDAO.java        ← DML + DRL for Cancel + Refund
             │
+            ├── util/
+            │ └── ValidationUtil.java ← Input validation (email, phone)
+            │
+            │
             ├── service/
             │   ├── Bookable.java               ← Interface (book, cancel, view)
             │   ├── Payable.java                ← Interface (processPayment)
