@@ -76,7 +76,7 @@ MovieBookingSystem/
 | **Inheritance** | `Admin extends User`, `Customer extends User`, `CardPayment extends Payment`, `UPIPayment extends Payment`, `NetBankingPayment extends Payment` |
 | **Polymorphism** | `getDetails()` overridden in Admin & Customer; `getPaymentSummary()` overridden in all 3 payment subclasses |
 | **Interface** | `Bookable` (book, cancel, viewBookingDetails), `Payable` (processPayment) |
-| **Packages** | `com.moviebooking.db`, `.model`, `.dao`, `.service`, `.exception`, `.ui`, '.util' |
+| **Packages** | `com.moviebooking.db`, `.model`, `.dao`, `.service`, `.exception`, `.ui`, `.util`|
 | **Encapsulation** | All fields are `private` with public getters/setters |
 | **Exception Handling** | 5 custom exceptions + specific catch blocks |
 
